@@ -1,0 +1,4 @@
+observation_id,time,batteryvoltage,rebootcount,eclipse,link
+15530610,2026-11-25T19-43-26,7897,1475,False,https://network.satnogs.org/observations/15530610/
+15535825,2026-11-26T19-33-53,7907,1475,False,https://network.satnogs.org/observations/15535825/
+15538455,2026-11-26T23-05-25,7876,1475,False,https://network.satnogs.org/observations/15538455/

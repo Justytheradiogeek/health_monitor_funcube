@@ -1,0 +1,6 @@
+# Recordings: download from SatNOGS, not stored in this repository
+*.ogg
+*.wav
+
+# Temporary decoder output
+result.txt
